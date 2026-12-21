@@ -77,10 +77,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <input id="email" name="email" type="text" value="<?= escape($email) ?>">
 
         <label for="rating">Penilaian (1–5)</label>
-        <input id="rating" name="rating" inputmode="numeric" value="<?= escape($ratingInput) ?>" required>
+        <input id="rating" name="rating" inputmode="numeric" value="<?= escape($ratingInput) ?>">
 
         <label for="captcha">Berapakah <?= escape(newCaptcha()) ?>?</label>
-        <input id="captcha" name="captcha" inputmode="numeric" required>
+        <input id="captcha" name="captcha" inputmode="numeric">
 
         <button type="submit">Hantar</button>
     </form>
